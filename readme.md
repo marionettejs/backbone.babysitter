@@ -1,5 +1,11 @@
 # Backbone.BabySitter
 
+## Legacy package
+
+Backbone.BabySitter is no longer maintained. For new development, [Marionette v5](https://marionettejs.com/) provides CollectionView and Region APIs to manage child view ownership and lifecycle. These cover common BabySitter use cases, but are not a drop-in replacement for its child-view container API.
+
+The existing releases and documentation below remain available.
+
 [![Build Status](https://travis-ci.org/marionettejs/backbone.babysitter.svg?branch=master)](https://travis-ci.org/marionettejs/backbone.babysitter)
 
 Manage child views in a Backbone.View.
